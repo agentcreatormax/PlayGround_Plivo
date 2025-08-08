@@ -1,0 +1,181 @@
+/* src/components/styles/Login.css */
+
+/* Basic body styling for full-height background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Main container for the login page */
+.min-h-screen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; /* Full viewport height */
+    padding: 1rem;
+    background: linear-gradient(to bottom right, #e0bdf6, #fccedb); /* Soft gradient */
+}
+
+/* Login/Sign Up card styling */
+.bg-white {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1); /* shadow-xl */
+    width: 100%;
+    max-width: 448px; /* max-w-md (448px) */
+    box-sizing: border-box; /* Ensures padding doesn't increase total width */
+}
+
+/* Page title */
+.text-3xl {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: bold;
+    color: #1a202c; /* gray-800 */
+    text-align: center;
+    margin-bottom: 1.5rem; /* mb-6 */
+}
+
+/* Error and success message styling */
+.bg-red-100 {
+    background-color: #fee2e2;
+    border: 1px solid #ef4444; /* border-red-400 */
+    color: #dc2626; /* text-red-700 */
+    padding: 0.75rem 1rem;
+    border-radius: 0.25rem; /* rounded */
+    margin-bottom: 1rem; /* mb-4 */
+    position: relative;
+}
+
+.bg-green-100 {
+    background-color: #dcfce7;
+    border: 1px solid #22c55e; /* border-green-400 */
+    color: #15803d; /* text-green-700 */
+    padding: 0.75rem 1rem;
+    border-radius: 0.25rem; /* rounded */
+    margin-bottom: 1rem; /* mb-4 */
+    position: relative;
+}
+
+.font-bold {
+    font-weight: bold;
+}
+
+/* Form section styling */
+.space-y-4 > div {
+    margin-bottom: 1rem; /* space-y-4 equivalent */
+}
+
+/* Label styling */
+label {
+    display: block;
+    color: #4a5568; /* gray-700 */
+    font-size: 0.875rem; /* text-sm */
+    font-weight: bold;
+    margin-bottom: 0.5rem; /* mb-2 */
+}
+
+/* Input field styling */
+input {
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); /* shadow */
+    appearance: none;
+    border: 1px solid #e2e8f0; /* border */
+    border-radius: 0.25rem; /* rounded */
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    color: #4a5568; /* gray-700 */
+    line-height: 1.25;
+    box-sizing: border-box; /* Crucial for full width */
+    transition: all 0.2s ease-in-out; /* transition duration-200 */
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(66, 153, 225, 0.5); /* focus:ring-2 focus:ring-blue-500 */
+    border-color: transparent; /* focus:border-transparent */
+}
+
+/* Button container */
+.flex-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.sm\:flex-row {
+    /* For small screens and up, make it a row */
+    @media (min-width: 640px) {
+        flex-direction: row;
+        gap: 1rem; /* space-x-4 */
+    }
+}
+
+.space-y-4 > button,
+.space-y-4 > div > button { /* Adjust for direct button children or buttons in div */
+    margin-bottom: 1rem; /* space-y-4 */
+}
+
+.sm\:space-y-0 > button,
+.sm\:space-y-0 > div > button { /* Remove vertical space on small screens */
+    @media (min-width: 640px) {
+        margin-bottom: 0;
+    }
+}
+
+/* Button styling */
+button[type="submit"] {
+    flex: 1; /* flex-1 */
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px; /* rounded-full */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* shadow-md */
+    transition: all 0.3s ease-in-out; /* transition duration-300 */
+    border: none;
+    cursor: pointer;
+}
+
+.bg-blue-500 {
+    background-color: #3b82f6;
+    color: white;
+}
+.bg-blue-500:hover {
+    background-color: #2563eb; /* hover:bg-blue-700 */
+}
+.bg-blue-500:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5), 0 0 0 4px rgba(59, 130, 246, 0.5); /* focus:ring-2 focus:ring-blue-500 focus:ring-opacity-75 */
+}
+
+.bg-green-500 {
+    background-color: #22c55e;
+    color: white;
+}
+.bg-green-500:hover {
+    background-color: #16a34a; /* hover:bg-green-700 */
+}
+.bg-green-500:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.5), 0 0 0 4px rgba(34, 197, 94, 0.5); /* focus:ring-2 focus:ring-green-500 focus:ring-opacity-75 */
+}
+
+/* Toggle mode text */
+.mt-6 {
+    margin-top: 1.5rem; /* mt-6 */
+}
+.text-center {
+    text-align: center;
+}
+.text-gray-600 {
+    color: #4a5568; /* gray-600 */
+}
+.text-sm {
+    font-size: 0.875rem; /* text-sm */
+}
+.text-blue-500 {
+    color: #3b82f6;
+}
+.text-blue-500:hover {
+    color: #2563eb; /* hover:text-blue-700 */
+}
+.font-semibold {
+    font-weight: 600;
+}

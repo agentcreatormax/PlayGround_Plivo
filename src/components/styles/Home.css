@@ -1,27 +1,139 @@
-*{
-    margin:0px;
-    border:0px;
-    padding:0px;
+/* src/components/styles/Home.css */
+
+/* Basic body styling for full-height background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
 }
 
-.page{
-    padding: 10px;
-    padding-left: 20px;
-    background-color: blue;
-    color: aliceblue;
-}
-.container{
-    height: 50vh;
+/* Main container for the Home page */
+.min-h-screen {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
-    gap: 30px;
+    justify-content: center;
+    min-height: 100vh; /* Full viewport height */
+    padding: 1rem;
+    background: linear-gradient(to bottom right, #bfdbfe, #e0f2fe); /* from-blue-100 to-indigo-200 */
 }
-.btns{
-    background-color: blue;
-    color: aliceblue;
-    border-radius: 5px;
-    width:250px;
-    padding: 10px;
-    font-size:2rem;
+
+/* Header styling */
+header {
+    width: 100%;
+    max-width: 1024px; /* max-w-4xl (1024px) */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem; /* py-4 px-6 */
+    background-color: #ffffff;
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* shadow-lg */
+    margin-bottom: 2rem; /* mb-8 */
+    box-sizing: border-box;
+}
+
+/* Page title (Welcome) */
+header h1 {
+    font-size: 2.25rem; /* text-4xl */
+    font-weight: 800; /* font-extrabold */
+    color: #1a202c; /* gray-800 */
+    letter-spacing: -0.025em; /* tracking-tight */
+}
+
+/* Logged in user email display */
+header p {
+    color: #4a5568; /* gray-600 */
+    font-size: 1rem;
+}
+
+/* Sign Out button */
+header button {
+    padding: 0.5rem 1.5rem; /* px-6 py-2 */
+    background-color: #ef4444; /* red-500 */
+    color: #ffffff;
+    font-weight: 600; /* font-semibold */
+    border-radius: 9999px; /* rounded-full */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* shadow-md */
+    transition: background-color 0.3s ease-in-out; /* transition duration-300 */
+    border: none;
+    cursor: pointer;
+}
+
+header button:hover {
+    background-color: #dc2626; /* hover:bg-red-600 */
+}
+
+header button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.5), 0 0 0 4px rgba(239, 68, 68, 0.5); /* focus:ring-2 focus:ring-red-500 focus:ring-opacity-75 */
+}
+
+/* Main content area (dropdown) */
+main {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1); /* shadow-xl */
+    width: 100%;
+    max-width: 448px; /* max-w-md */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    gap: 1.5rem; /* space-y-6 */
+}
+
+main h2 {
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: bold;
+    color: #374151; /* gray-700 */
+    margin-bottom: 1rem; /* mb-4 */
+}
+
+/* Dropdown container */
+.relative {
+    position: relative;
+    width: 100%;
+}
+
+select {
+    display: block;
+    appearance: none;
+    width: 100%;
+    background-color: #f9fafb; /* gray-50 */
+    border: 1px solid #d1d5db; /* gray-300 */
+    color: #374151; /* gray-700 */
+    padding: 0.75rem 1rem; /* py-3 px-4 */
+    padding-right: 2.5rem; /* pr-8 for arrow icon */
+    border-radius: 0.5rem; /* rounded-lg */
+    line-height: 1.25; /* leading-tight */
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); /* shadow-sm */
+    transition: all 0.3s ease-in-out; /* transition duration-300 */
+}
+
+select:focus {
+    outline: none;
+    background-color: #ffffff; /* focus:bg-white */
+    border-color: #3b82f6; /* focus:border-blue-500 */
+}
+
+/* Dropdown arrow icon */
+.pointer-events-none {
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding-left: 0.5rem; /* px-2 */
+    padding-right: 0.5rem;
+    color: #374151; /* gray-700 */
+}
+
+.pointer-events-none svg {
+    fill: currentColor;
+    height: 1rem; /* h-4 */
+    width: 1rem; /* w-4 */
 }

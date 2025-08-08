@@ -1,0 +1,196 @@
+/* src/components/styles/ImageAnalysis.css */
+
+/* Basic body styling for full-height background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Main container for the Image Analysis page */
+.min-h-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; /* Full viewport height */
+    padding: 1rem;
+    background: linear-gradient(to bottom right, #fefcbf, #fed7aa); /* from-yellow-100 to-orange-200 */
+}
+
+/* Header styling */
+header {
+    width: 100%;
+    max-width: 1024px; /* max-w-4xl */
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 1rem 1.5rem; /* py-4 px-6 */
+    background-color: #ffffff;
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* shadow-lg */
+    margin-bottom: 2rem; /* mb-8 */
+    box-sizing: border-box;
+}
+
+/* Back button */
+header button {
+    margin-right: 1rem; /* mr-4 */
+    padding: 0.75rem; /* p-3 */
+    background-color: #e2e8f0; /* gray-200 */
+    color: #4a5568; /* gray-700 */
+    border-radius: 9999px; /* rounded-full */
+    transition: background-color 0.3s ease-in-out;
+    border: none;
+    cursor: pointer;
+}
+
+header button:hover {
+    background-color: #cbd5e0; /* hover:bg-gray-300 */
+}
+
+header button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(160, 174, 192, 0.5), 0 0 0 4px rgba(160, 174, 192, 0.5);
+}
+
+header button svg {
+    font-size: 1.25rem; /* text-xl */
+}
+
+/* Page title */
+header h1 {
+    font-size: 2.25rem; /* text-4xl */
+    font-weight: 800; /* font-extrabold */
+    color: #1a202c; /* gray-800 */
+    letter-spacing: -0.025em;
+}
+
+/* Main content area */
+main {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1); /* shadow-xl */
+    width: 100%;
+    max-width: 448px; /* max-w-md */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    gap: 1.5rem; /* space-y-6 */
+}
+
+main h2 {
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: bold;
+    color: #374151; /* gray-700 */
+    margin-bottom: 1rem; /* mb-4 */
+}
+
+/* Form container */
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem; /* space-y-4 */
+}
+
+/* Label for input */
+label {
+    display: block;
+    color: #4a5568; /* gray-700 */
+    font-size: 0.875rem; /* text-sm */
+    font-weight: bold;
+    margin-bottom: 0.5rem; /* mb-2 */
+}
+
+/* File input styling */
+input[type="file"] {
+    display: block;
+    width: 100%;
+    font-size: 0.875rem; /* text-sm */
+    color: #6b7280; /* text-gray-500 */
+    padding: 0.5rem 0; /* Add some vertical padding for better look */
+}
+
+input[type="file"]::file-selector-button {
+    margin-right: 1rem; /* file:mr-4 */
+    padding: 0.5rem 1rem; /* file:py-2 file:px-4 */
+    border-radius: 9999px; /* file:rounded-full */
+    border: 0; /* file:border-0 */
+    font-size: 0.875rem; /* file:text-sm */
+    font-weight: 600; /* file:font-semibold */
+    background-color: #fffbeb; /* file:bg-yellow-50 */
+    color: #b45309; /* file:text-yellow-700 */
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out; /* hover:file:bg-yellow-100 transition duration-200 */
+}
+
+input[type="file"]::file-selector-button:hover {
+    background-color: #fef3c7; /* hover:file:bg-yellow-100 */
+}
+
+
+/* Image preview container */
+.mt-4 {
+    margin-top: 1rem; /* mt-4 */
+}
+.border-2 {
+    border-width: 2px;
+}
+.border-gray-300 {
+    border-color: #d1d5db;
+}
+.rounded-lg {
+    border-radius: 0.5rem;
+}
+.overflow-hidden {
+    overflow: hidden;
+}
+.justify-center {
+    justify-content: center;
+}
+.items-center {
+    align-items: center;
+}
+.flex {
+    display: flex;
+}
+
+/* Image preview */
+img {
+    max-width: 100%;
+    height: auto;
+    max-height: 16rem; /* max-h-64 */
+    object-fit: contain;
+}
+
+/* Selected file name */
+p.mt-2 {
+    margin-top: 0.5rem; /* mt-2 */
+    font-size: 0.875rem; /* text-sm */
+    color: #4a5568; /* gray-600 */
+}
+
+/* Analyze Image button */
+button[type="submit"] {
+    width: 100%;
+    background-color: #f97316; /* orange-500 */
+    color: #ffffff;
+    font-weight: bold;
+    padding: 0.5rem 1rem; /* py-2 px-4 */
+    border-radius: 9999px; /* rounded-full */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* shadow-md */
+    transition: background-color 0.3s ease-in-out; /* transition duration-300 */
+    border: none;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #ea580c; /* hover:bg-orange-600 */
+}
+
+button[type="submit"]:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.5), 0 0 0 4px rgba(249, 115, 22, 0.5); /* focus:ring-2 focus:ring-orange-500 focus:ring-opacity-75 */
+}
